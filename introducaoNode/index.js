@@ -1,19 +1,21 @@
-// function somar(n1,n2) {
-
-//     return n1 + n2;
-
+// const soma = () => {
 // }
 
+// function somar (n1, n2) {
+//   return n1 + n2
+// }
 // console.log(somar(2,3))
 
-const os = require('os')
-import fs from 'fs';
-import chalk from 'chalk'
+import os from "os";
+import fs from "fs";
+import chalk from "chalk";
 
-console.log('Sistema operacional', os.platform())
-console.log('Usuario', os.userInfo())
-console.log('Arquitetura', os.arch())
+console.log("Sistema operacional", os.platform());
+console.log("Usuario", os.userInfo());
+console.log("Arquitetura", os.arch());
 
-console.log(chalk.blue("Texto Azul"))
+console.log(chalk.blue.bold("Texto azul"));
 
-fs.writeFileSync('mensagem.txt', 'olá mundo!')
+console.log(chalk.bgGreen("Texto de sucesso"));
+
+fs.writeFileSync("mensagem.txt", "Olá mundo!");
